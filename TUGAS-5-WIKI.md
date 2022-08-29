@@ -57,6 +57,6 @@
 
 ![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(134).png)
 
-Jika sudah selesai dan proses build telah berhasil, maka akan berubah seperti di bawah ini. Pada bagian title yang sebelumnya WaysHub telah menjadi WaysHub - Angga Nugraha
+## Jika sudah selesai dan proses build telah berhasil, maka akan berubah seperti di bawah ini. Pada bagian title yang sebelumnya WaysHub telah menjadi WaysHub - Angga Nugraha
 
 ![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(135).png)
