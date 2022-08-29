@@ -47,7 +47,8 @@
 ## Update code
 ## Sekarang kita akan mencoba mempraktekkan bagaimana cara kerja dari CI/CD, setiap ada perubahan code maka code tersebut akan dikirimkan ke server Cloudflare Pages.
 
-## Sekarang kita akan mencoba untuk melakukan perubahan code pada bagian title, Kita coba ubah pada bagian <title> ... </title>, dimaksudkan untuk mengetahui apakah proses CI/CD berhasil atau tidak.
+## Kemudian lakukan perubahan pada file /public/index.html bagian <title>WaysHub</title> menjadi <title>WaysHub - Nama Anda</title>
+
 
 ![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(138).png)
 
@@ -58,5 +59,7 @@
 ![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(134).png)
 
 ## Jika sudah selesai dan proses build telah berhasil, maka akan berubah seperti di bawah ini. Pada bagian title yang sebelumnya WaysHub telah menjadi WaysHub - Angga Nugraha
+
+## Pasikan CI/CD berjalan dengan baik hingga aplikasi dapat di akses
 
 ![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(135).png)
