@@ -35,3 +35,24 @@
 ## Setelah Itu Scrool Kebawah Dan Klik Continue To Project
 
 ![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(121).png)
+
+## Sekarang kita coba akses aplikasi yang sudah kita deploy menggunakan cloudflare ini dengan url yang ada di sebelah Domains.
+
+![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(123).png)
+
+## Berikut adalah website yang telah berhasil dijalankan ke server Cloudflare Pages.
+
+![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(125).png)
+
+## Update code
+## Sekarang kita akan mencoba mempraktekkan bagaimana cara kerja dari CI/CD, setiap ada perubahan code maka code tersebut akan dikirimkan ke server Cloudflare Pages.
+
+## Sekarang kita akan mencoba untuk melakukan perubahan code pada bagian title, Kita coba ubah pada bagian <title> ... </title>, dimaksudkan untuk mengetahui apakah proses CI/CD berhasil atau tidak.
+
+![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(138).png)
+
+## Selanjutnya kita coba lihat di Cloudflare pages kita, disini Cloudflare secara otomatis melakukan build ulang, kenapa? karena sebelumnya kita sudah melakukan suatu perubahan di bagian title tadi. Selanjutnya kita tunggu saja sampai proses build selesai.
+
+![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(131).png)
+
+![](https://github.com/Angga6699/Batch13/blob/main/Screenshot%20(134).png)
